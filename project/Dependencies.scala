@@ -33,7 +33,7 @@ object Dependencies {
     val ScalaXmlVersion: String                        = "2.4.0"
     val JacksonVersion: String                         = "2.22.0"
     val JacksonAnnotationsVersion: String              = "2.22"
-    val NettyVersion: String                           = "4.2.15.Final"
+    val NettyVersion: String                           = "4.2.16.Final"
   }
 
   // include the dependencies
