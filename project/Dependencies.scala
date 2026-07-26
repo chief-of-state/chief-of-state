@@ -9,7 +9,7 @@ object Dependencies {
   object Versions {
     val ScalaVersion: String                = "3.3.8"
     val PekkoVersion: String                = "1.6.0"
-    val PekkoHttpVersion: String            = "1.3.0"
+    val PekkoHttpVersion: String            = "1.4.0"
     val ScalapbCommonProtoVersion: String   = "2.9.6-0"
     val SilencerVersion: String             = "1.7.19"
     val LogbackVersion: String              = "1.5.35"
